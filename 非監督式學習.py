@@ -23,5 +23,3 @@ df["cluster"] = labels
 
 print("===== 分群結果 =====")
 print(df[["縣市", "cluster"]])
-
-df.to_excel(r"C:\Users\seanko\Desktop\新增資料夾\cluster_result.xlsx", index=False)
